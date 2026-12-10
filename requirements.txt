@@ -1,0 +1,4 @@
+python-dotenv>=1.2
+langsmith>=0.16
+langchain-openai>=1.8
+deepeval>=4.3
